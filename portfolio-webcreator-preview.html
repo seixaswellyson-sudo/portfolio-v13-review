@@ -974,6 +974,8 @@ void main() {
 @keyframes wc-glow-layer{from{transform:translateY(-40%) scale(var(--arc-size))}to{transform:translateY(0) scale(var(--arc-size))}}
 .wc-intro-spacer{height:0;display:block;pointer-events:none}
 .wc-intro-ready .wc-intro-spacer{height:max(22px,calc(100svh - var(--wc-intro-gap-origin, 100svh) + 14px))}
+/* Keep the introduction close to the calls to action on phones, including desktop-site view. */
+@media(max-width:700px),(orientation:portrait){.wc-intro-ready .wc-intro-spacer{height:28px}}
 .wc-intro-ready .hero .vid{margin-top:0;transform:none!important;animation:none!important;transition:none!important;opacity:1!important}.wc-intro-ready .hero #iv{transform:none!important;animation:none!important}
 .wc-intro-ready .hero #iv{opacity:1;transition:opacity .6s ease-out;}
 .wc-intro-ready .hero .vid.wc-video-pending #iv{opacity:0;}
